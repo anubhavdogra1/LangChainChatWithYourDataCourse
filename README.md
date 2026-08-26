@@ -1,8 +1,4 @@
 # LangChain: Chat with Your Data (RAG Chatbot)
-
-[View Certificate](https://www.deeplearning.ai/accomplishments/d8efbcd0-ea09-4d3e-8794-116c7d905c17)
-
-
 An end-to-end **Retrieval-Augmented Generation (RAG)** pipeline and interactive conversational assistant built with **LangChain**, **OpenAI**, **ChromaDB**, and **Panel**. This repository implements document loading, chunking, semantic embedding, vector database indexing, advanced retrieval techniques (MMR, self-querying, contextual compression), conversational memory, and a custom UI dashboard.
 
 ---
@@ -182,7 +178,11 @@ qa = ConversationalRetrievalChain.from_llm(
 response = qa({"question": "What are the prerequisites for this course?"})
 print(response["answer"])
 ```
+---
+## 📜 Acknowledgments
 
+- Course created by **[DeepLearning.AI](https://www.deeplearning.ai/)** in partnership with **[LangChain](https://www.langchain.com/)**.
+- Chatbot UI inspiration: Sophia Yang's [tutorials-LangChain](https://github.com/sophiamyang/tutorials-LangChain).
 ---
 ## ✍️ Contact 
 
@@ -195,8 +195,3 @@ anubhavdogra7@gmail.com
 ## 📄 License
 
 This project is licensed under the **MIT License** — see the LICENSE file for details.
-
-## 📜 Acknowledgments
-
-- Course created by **[DeepLearning.AI](https://www.deeplearning.ai/)** in partnership with **[LangChain](https://www.langchain.com/)**.
-- Chatbot UI inspiration: Sophia Yang's [tutorials-LangChain](https://github.com/sophiamyang/tutorials-LangChain).
